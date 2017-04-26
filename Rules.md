@@ -1,6 +1,6 @@
-#Rules of /r/homelab
+# Rules of /r/homelab
 
-##Why are there so many rules?
+## Why are there so many rules?
 
 This is a friendly sub with a lot of active users, these rules are here to keep order and maintain a pleasant experience. So, please take these rules into consideration when posting/commenting on anything in this sub. Please message the mods to ask any questions or to raise concerns about anything.
 
