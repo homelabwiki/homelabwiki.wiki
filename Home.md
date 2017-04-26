@@ -14,6 +14,7 @@ Read them, learn them, feel them within you.
 
 # Introduction
 
+https://github.com/homelabwiki/homelabwiki/wiki/introduction
 
 An introduction into the world of homelabbing and why we lab, if you're new you should read this!
 
