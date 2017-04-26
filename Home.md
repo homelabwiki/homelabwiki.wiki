@@ -1,12 +1,12 @@
-Welcome to the homelabwiki wiki!
+# Welcome to the homelabwiki wiki!
 
-Index
+## Index
 
 Welcome to the /r/homelab wiki! Here we have a few common questions and some resources for places to get more information.
 
-Wiki pages:
+# Wiki pages:
 
-Rules
+`Rules` https://github.com/homelabwiki/homelabwiki/wiki/Rules
 
 Read them, learn them, feel them within you.
 
