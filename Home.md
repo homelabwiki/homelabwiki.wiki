@@ -14,44 +14,67 @@ Read them, learn them, feel them within you.
 
 # Introduction
 
+
 An introduction into the world of homelabbing and why we lab, if you're new you should read this!
 
-Software
+# Software
+
+https://github.com/homelabwiki/homelabwiki/wiki/Software
 
 A comprehensive list of software that homelabbers use.
 
-Hardware Guide
+# Hardware Guide
+
+https://github.com/homelabwiki/homelabwiki/wiki/hardware
 
 What hardware should you buy? Where to buy from? Look here.
 
-Buying Guide
+# Buying Guide
+
+https://github.com/homelabwiki/homelabwiki/wiki/buyingguide
 
 How to buy homelab equipment wisely, great for beginners!
 
-Networking Gear
+# Networking Gear
+
+https://github.com/homelabwiki/homelabwiki/wiki/networking
 
 What Networking Equipment should you buy? Where to buy from? Look here.
 
-Tutorials
+# Tutorials
+
+https://github.com/homelabwiki/homelabwiki/wiki/tutorials
 
 Tutorials and How-To's for various setups.
 
-Resources
+# Resources
+
+https://github.com/homelabwiki/homelabwiki/wiki/resources
 
 Useful resources including user blogs.
 
-Vendors
+# Vendors
 
 Useful vendors you may wish to check out.
 
-dB and BTU Charts
+# dB and BTU Charts
+
+https://github.com/homelabwiki/homelabwiki/wiki/dBBTU
 
 Useful table for dB and BTU resources.
 
-Build Logs
+# Build Logs
+
+https://github.com/homelabwiki/homelabwiki/wiki/build-logs
 
 Create your own wiki page on your system/lab build here!
 
-FAQ
+# FAQ
+
+https://github.com/homelabwiki/homelabwiki/wiki/faq
 
 FAQ.
+
+# FTP
+
+https://github.com/homelabwiki/homelabwiki/wiki/FTP
