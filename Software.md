@@ -90,4 +90,417 @@ http://www.parallels.com/uk/products/desktop/
 
 Use both Mac and Windows applications on your Mac without rebooting! Microsoft Office for Windows, Internet Explorer, Access, Visual Studio, AutoCAD, Project, Visio, and hundreds of others.
 
+## Networking
+
+### pfSense
+
+https://www.pfsense.org/
+
+pfSense is easily /r/homelab's go to software firewall, with many enterprise options and it's easy management it's great for all users, skilled or not. pfSense is an open source firewall/router computer software distribution based on FreeBSD. It is installed on a physical computer or a virtual machine to make a dedicated firewall/router for a network and is noted for its reliability and offering features often only found in expensive commercial firewalls.
+
+### Open vSwitch
+
+http://openvswitch.org/
+
+Open vSwitch is a production quality, multilayer virtual switch licensed under the open source Apache 2.0 license. It is designed to enable massive network automation through programmatic extension, while still supporting standard management interfaces and protocols.
+
+### VyOS
+
+http://vyos.net/wiki/Main_Page
+
+VyOS is a Linux-based network operating system that provides software-based network routing, firewall, and VPN functionality. VyOS is a free, open-source community fork of Vyatta. It can run on any hypervisor and features a fully scriptable CLI. It supports major network protocols like BGP, OSPF, MPLS, IPsec and several others. One of the coolest features of VyOS is its DMVPN support. It allows you to have VPNs back to a Hub, then allow for the automatic creation of spoke-spoke VPN tunnels as needed.
+
+## Storage
+
+### DrivePool
+
+https://stablebit.com/DrivePool
+
+DrivePool is a state of the art disk pooling application that features file and directory duplication. It combines any drive you wish to add to the pool so that Windows thinks is one drive (it’s a virtual drive). It uses the NTFS filesystem that is standard in all Windows machines and can be controlled as such. There are no limits to the size of the disk that can be added to the pool and you can have different sized disks in the same pool while going beyond the 16TB NTFS maximum.
+
+### DriveBender
+
+http://www.division-m.com/drivebender/
+
+The class leading storage pooling technology for Microsoft Windows. Developed by Division-M, Drive Bender allows for file redundancy via file duplication, and unlike RAID, does not require any proprietary drive format or complicated setup. (Now free)
+
+### CloudExtender
+
+http://www.division-m.com/cloudxtender/
+
+Local Windows storage, powered by the cloud... with optional, state of the art TNO (trust no one) file encryption built right in. Create a Windows drive or folder that maps directly to your favorite storage platform in minutes.
+
+### unRAID
+
+https://lime-technology.com/
+
+A network-attached storage operating system that can be run from a USB stick to share our disks. The newest version (6.2), enables dual-parity drives, cache pooling, and up to 24 assignable disks.
+
+### SnapRAID
+
+http://www.snapraid.it/
+
+A backup program for disk arrays. It stores parity information of your data and it recovers from up to six disk failures.
+
+### flexRAID
+
+http://www.flexraid.com/
+
+A family of storage data protection products that provide great flexibility and various innovations. The current product line includes: RAID over File System (RAID-F) Transparent RAID (tRAID).
+
+### FreeNAS
+
+An operating system that can be installed on virtually any hardware platform to share computer data storage over a computer network. Please see the [FreeNAS Hardware Recommendation Thread](https://forums.freenas.org/index.php?threads/hardware-recommendations-read-this-first.23069/) for more info.
+
+[Can I virtualize FreeNAS?](https://www.reddit.com/r/homelab/wiki/hardware/virtfreenas)
+
+### napp-it
+
+https://napp-it.org/
+
+A highend ZFS storage solution without the cost. Please visit these threads for questions. [Here is the ServeTheHome forum](https://forums.servethehome.com/index.php?threads/napp-it-and-omnios-esxi-zfs-appliance-it-works.2476/) where the dev 'Gea' helps out & also here on [Hardforum](https://hardforum.com/threads/opensolaris-derived-zfs-nas-san-omnios-openindiana-solaris-and-napp-it.1573272/)
+
+### Rockstor
+
+http://rockstor.com/
+
+A free and open source NAS (Network Attached Storage) solution. It's a software solution and can be installed on any hardware or a virtual machine satisfying these minimum requirements.
+
+### nas4free
+
+http://www.nas4free.org/
+
+The NAS4Free operating system can be installed on virtually any hardware platform to share computer data storage over a computer network. [nas4free hardware requirements](http://wiki.nas4free.org/doku.php?id=documentation:setup_and_user_guide:hardware_requirements)
+
+### Xpenology
+
+http://xpenology.com/
+
+The name of a Linux boot image, which allows to run operating system Sinology DSM on almost any hardware (not just Synology).
+
+### owncloud
+
+https://owncloud.org/
+
+A self-hosted file sync and share server.
+
+### Nextcloud
+
+https://nextcloud.com/
+
+A fork of ownCloud designed to be more community focused. Nextcloud is a drop-in replacement for ownCloud.
+
+### openFiler
+
+https://www.openfiler.com/
+
+Provides a simple way to deploy and manage networked storage.
+
+### openATTIC
+
+http://openattic.org/home.html
+
+openATTIC combines open source storage tools in such a way that their entire functionality can be managed through a central interface. Carefully matched components ensure both stability and security. Its open interface enables you to integrate openATTIC to provisioning, monitoring and backup systems.
+
+### OpenMediaVault
+
+http://www.openmediavault.org/
+
+The open network attached storage solution. Great for beginners with a simple and intuitive web interface that does not require a lot of resources.
+
+### Storage Spaces Direct
+
+https://blogs.technet.microsoft.com/filecab/2016/11/21/deep-dive-pool-in-spaces-direct/
+
+Available only on Windows Server 2016 and later, Storage Spaces Direct builds on the previous Storage Spaces technologies to offer a homogeneous shared-nothing storage solution that scales similarly to ScaleIO. Storage and compute are on the same nodes, reducing cost and complexity.
+
+## Monitoring
+
+Nagios
+
+A powerful monitoring system that enables organizations to identify and resolve IT infrastructure problems before they affect critical business processes.
+
+OMD
+
+OMD avoids the tedious work of manually compiling and integrating Nagios addons while at the same time avoiding the problems of pre-packaged installations coming with your Linux distribution. It bundles Nagios together with many important addons and can easily be installed on every major Linux distribution.
+
+Pandorafms
+
+The most flexible monitoring software in the market. With a single tool, Pandora FMS can monitor everything: infrastructure, applications, services, and business progress.
+
+PRTG
+
+A network monitoring software that is powerful and easy to use. Free for 100 sensors.
+
+Zabbix
+
+The ultimate enterprise-level software designed for real-time monitoring of millions of metrics collected from tens of thousands of servers, virtual machines and network devices.
+
+Observium
+
+A low-maintenance auto-discovering network monitoring platform supporting a wide range of device types, platforms and operating systems.
+
+LibreNMS
+
+A fully featured network monitoring system that provides a wealth of features and device support.
+
+Cacti
+
+A complete network graphing solution designed to harness the power of RRDTool's data storage and graphing functionality.
+
+Munin
+
+Surveys all your computers and remembers what it saw. It presents all the information in graphs through a web interface.
+
+ZenOSS
+
+An award winning, open source monitoring product that automatically discovers resources, without the use of agents, and provides visibility across all aspects of your IT environment whether physical, virtual.
+
+AlienVault OSSIM
+
+An open source security information and event management system. OSSIM combines Snort, OpenVAS, Nagios, OSSEC, and other tools into a single portal with log collection and correlation.
+
+Graylog
+
+Centralize and aggregate all your log files for 100% visibility. Use our powerful query language to search through terabytes of log data to discover and analyze important information.
+
+Sensu
+
+Monitoring that doesn't suck. Monitor servers, services, application health, and business KPIs. Collect and analyze custom metrics. Get notified about failures before your users do.
+
+Spiceworks Network Monitor
+
+Spiceworks is a free network monitoring software that runs on Windows. It's very easy to set up and use, although it's a bit limited.
+
+Cabot
+
+Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty.
+
+Desktop Central
+
+Self-hosted, inventory and patch management for Windows and Linux. Really nice to automate updates of OS and 3rd party. Supports up to 25 devices for free. Also includes MDM for mobile devices.
+
+Configuration Management
+
+The Foreman
+
+Foreman (also known as The Foreman) is an open source complete life cycle systems management tool for provisioning, configuring and monitoring of physical and virtual servers.
+
+The Foreman tutorial
+r10k
+
+R10k provides a general purpose toolset for deploying Puppet environments and modules. It implements the Puppetfile format and provides a native implementation of Puppet dynamic environments.
+
+r10k tutorial
+Media
+
+Plex
+
+Plex is a media server software package that organizes all of your media and can allow you access to it anywhere in the world on nearly every device available. It supports multiple file formats with movies, music, and photos while transcoding any media to devices that can’t support it.
+
+Emby
+
+Media server for personal streaming movies tv music photos in mobile app or browser for all devices including android, iOS, windows phone, appletv, androidtv, smarttv, and dlna.
+
+Kodi
+
+Kodi® Kodi® (formerly known as XBMC™) is an award-winning free and open source (GPL) software media center for playing videos, music, pictures, games, and more. Kodi runs on Linux, OS X, Windows, iOS, and Android, featuring a 10-foot user interface for use with televisions and remote controls.
+
+Remote Access
+
+Guacamole
+
+A clientless remote desktop gateway. It supports standard protocols like VNC and RDP.
+
+Chrome Remote Desktop
+
+Allows users to remotely access another computer through Chrome browser or a Chromebook.
+
+mRemoteNG
+
+A fork of mRemote, an open source, tabbed, multi-protocol, remote connections manager. mRemoteNG adds bug fixes and new features to mRemote.
+
+NoMachine
+
+Get to your desktop at the speed of light. NoMachine is the fastest remote desktop you have ever tried. Control any computer in the world and start working on it
+
+Terminals
+
+Terminals is a secure, multi tab terminal services/remote desktop client for Windows that supports RDP/VNC/VMRC/SSH/Telnet/RAS/ICA Citrix, and HTTP/HTTPS viewers
+
+Remote Desktop Gateway
+
+Remote Desktop Gateway (or RDG) is a Windows Server specific role which proxies Remote Desktop (RDP) connections from your favorite RDP client over an externally accessible HTTPS connection, allowing you to more easily bypass strict firewalls, as well as integrate it with your existing web infrastructure, such as behind a web application firewall, load balancer, or reverse proxy.
+
+Remote Configuration / Management
+
+Webmin
+
+Webmin is a web-based interface for system administration for Unix. Using any modern web browser, you can setup user accounts, Apache, DNS, file sharing and much more.
+
+Ajenti
+
+Ajenti is a Linux & BSD web admin panel.
+
+InterWorx
+
+InterWorx is a Linux-based web hosting control panel that provides a graphical interface and automation tools designed to simplify the process of hosting a website. Note: Resellers can provide a single-domain free license.
+
+cPanel
+
+cPanel is a Linux-based web hosting control panel that provides a graphical interface and automation tools designed to simplify the process of hosting a web site.
+
+Cockpit
+
+Cockpit is an interactive server admin interface for GNU/Linux. It is easy to use and very light weight.
+
+VoIP
+
+Elastix
+
+An Open Source Software to establish Unified Communications. About this concept, Elastix goal is to incorporate all the communication alternatives, available at an enterprise level, into a unique solution.
+
+Asterisk
+
+An open source framework for building communications applications. Asterisk turns an ordinary computer into a communications server.
+
+FreePBX
+
+A web-based open source GUI (graphical user interface) that controls and manages Asterisk (PBX).
+
+Backup
+
+xapi-back
+
+A simple backup tool for XenServer or XCP – xen hypervisors using xapi toolstack. xapi-back is a command line tool with simple and clear interface (command + options). The tool is written in python.
+
+Veeam Endpoint Backup Free
+
+Provides a simple solution for backing up Windows-based desktops and laptops.
+
+FOG
+
+A free, open source computer cloning solution.
+
+ERPXE
+
+A complete PXE solution featuring a broad range of recovery tools and various OS installations in one box.
+
+VSquare
+
+Backup suite for ESXi and Hyper-V. Supports the free ESXi version over SSH.
+
+Veeam Availability Suite v9.5
+
+Veeam Availability Suite v9.5 is a combination of Veeam Backup & Replication™ and Veeam ONE™ , can backup Hyper-V and VMware ESXi (Veeam v9.5u1 supports VMware v6.5 products as of 20Jan17.)
+
+unitrends free
+
+Virtual appliance-based backup for ESXi and Hyper-V with enterprise features, such as cloud integration and instant VM recovery, and protects up to 1.0 TB of data (for free!).
+
+VDP
+
+VMware vSphere Data Protection, native ESXi backup. Easy to use but requires internal forward and reverse DNS lookup.
+
+vSphere Standalone Converter
+
+Not strictly a backup solution, this tool converts physical machines to virtual machines and permits conversion between vm formats.
+
+XSI Backup
+
+Compatible with both free and commercial versions of VMWare ESXi, from ESXi 5.1 upwards.
+
+Export-VApp - vSphere PowerCLI
+
+Exports a vApp or a single virtual machine as an .OVA or .OVF file. Requires installation of PowerCLI.
+
+Documentation
+
+DokuWiki
+
+A simple to use and highly versatile Open Source wiki software that doesn't require a database.
+
+gollum
+
+A simple, Git-powered wiki with a sweet API and local frontend.
+
+BookStack
+
+A simple, self-hosted, easy-to-use platform for organizing and storing information.
+
+phpIPAM
+
+An open-source web IP address management application (IPAM).
+
+Paperwork
+
+Aims to be an open-source, self-hosted alternative to services like Evernote ®, Microsoft OneNote ® or Google Keep ®.
+
+Confluence
+
+Feature rich wiki software. Costs $10 (one time cost) and can be integrated with Atlassian's other software such as Jira and HipChat.
+
+Network Diagrams
+
+draw.io
+
+Free online diagram creating with export/save functions!
+
+Gliffy
+
+Create professional-quality Flowcharts, Wireframes, UML diagrams, and more.
+
+rackdiag
+
+Simple diagrams for racks.
+
+blockdiag
+
+Simple diagrams for networks.
+
+RackTables
+
+A nifty and robust solution for data center and server room asset management.
+
+yEd Graph Editor
+
+A powerful desktop application that can be used to quickly and effectively generate high-quality diagrams.
+
+Dashboards
+
+Netdata
+
+PRTG
+
+Offers 100 sensors for free.
+
+Kibana
+
+Integrates with Elasticsearch and Logstash to form the ELK stack.
+
+Grafana
+
+freeboard
+
+JumpSquares
+
+SexiGraf
+
+Baked in with Grafana and support for vCenter.
+
+SexiLog
+
+IP Address and Infrastructure Management
+
+NetBox
+
+Web based IP Address management and infrastructure management developed by DigitalOcean. Extremely easy to install using Docker containers. GitHub repo is located here
+
+phpIPAM
+
+Open source IP address management
+
+TEEMIP
+
+TeemIp is an Open Source web 2.0 application that enables professional IP Management activity within IT departments of all sizes. It provides to network administrators a simple and powerfull toolset to manage their IPv4 and IPv6 plans, subnet space and IPs in accordance with best in class IP management practices:
 
