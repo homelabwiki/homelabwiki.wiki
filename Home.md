@@ -4,13 +4,15 @@
 
 Welcome to the /r/homelab wiki! Here we have a few common questions and some resources for places to get more information.
 
-# Wiki pages:
+## Wiki pages:
 
-`Rules` https://github.com/homelabwiki/homelabwiki/wiki/Rules
+# Rules
+ 
+https://github.com/homelabwiki/homelabwiki/wiki/Rules
 
 Read them, learn them, feel them within you.
 
-Introduction
+# Introduction
 
 An introduction into the world of homelabbing and why we lab, if you're new you should read this!
 
