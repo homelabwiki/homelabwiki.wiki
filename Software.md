@@ -77,3 +77,17 @@ SmartOS is an open-source in memory operating system built on the [Illiumos](htt
 http://www.vmware.com/uk/products/workstation
 
 VMware Workstation Pro transforms the way technical professionals develop, test, demonstrate and deploy software by running multiple x86-based operating systems simultaneously on the same PC.
+
+### Oracle VirtualBox
+
+https://www.virtualbox.org/
+
+VirtualBox is a powerful x86 and AMD64/Intel64 software virtualization product for enterprise as well as home use. Not only is VirtualBox an extremely feature rich, high performance product for enterprise customers, it is also the only professional solution that is freely available as Open Source Software under the terms of the GNU General Public License (GPLv2).
+
+### Parallels Desktop 11 (Mac)
+
+http://www.parallels.com/uk/products/desktop/
+
+Use both Mac and Windows applications on your Mac without rebooting! Microsoft Office for Windows, Internet Explorer, Access, Visual Studio, AutoCAD, Project, Visio, and hundreds of others.
+
+
