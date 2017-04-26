@@ -10,7 +10,7 @@ Students enrolled in secondary and post-secondary education are eligible for fre
 
 ## Bare Metal Hypervisors (Type 1)
 
-# VMware vSphere ESXi
+### VMware vSphere ESXi
 
 http://www.vmware.com/uk/products/vsphere/features/esxi-hypervisor.html
 
