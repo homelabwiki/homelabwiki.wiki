@@ -1,10 +1,10 @@
-Rules of /r/homelab
+# **Rules of /r/homelab**
 
-Why are there so many rules?
+## **Why are there so many rules?**
 
 This is a friendly sub with a lot of active users, these rules are here to keep order and maintain a pleasant experience. So, please take these rules into consideration when posting/commenting on anything in this sub. Please message the mods to ask any questions or to raise concerns about anything.
 
-Don't be an asshole.
+**## Don't be an asshole.**
 
 This is a great community with many awesome people, don't ruin that. Any negativity or unnecessary comments will be dealt with and possible bans will be handed out.
 
