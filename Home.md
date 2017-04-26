@@ -1,6 +1,6 @@
 # Welcome to the homelabwiki wiki!
 
-## Index
+### Index
 
 Welcome to the /r/homelab wiki! Here we have a few common questions and some resources for places to get more information.
 
