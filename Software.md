@@ -58,7 +58,7 @@ oVirt is free, open-source virtualization management platform. It was founded by
 
 * [oVirt Cluster Setup tutorial](https://www.reddit.com/r/homelab/wiki/software/ovirt)
 
-## Proxmox Virtual Environment
+### Proxmox Virtual Environment
 
 https://www.proxmox.com/en/proxmox-ve
 
@@ -216,169 +216,243 @@ Available only on Windows Server 2016 and later, Storage Spaces Direct builds on
 
 ## Monitoring
 
-Nagios
+### Nagios
+
+https://www.nagios.org/
 
 A powerful monitoring system that enables organizations to identify and resolve IT infrastructure problems before they affect critical business processes.
 
-OMD
+### OMD
+
+http://omdistro.org/
 
 OMD avoids the tedious work of manually compiling and integrating Nagios addons while at the same time avoiding the problems of pre-packaged installations coming with your Linux distribution. It bundles Nagios together with many important addons and can easily be installed on every major Linux distribution.
 
-Pandorafms
+### Pandorafms
+
+http://pandorafms.com/
 
 The most flexible monitoring software in the market. With a single tool, Pandora FMS can monitor everything: infrastructure, applications, services, and business progress.
 
-PRTG
+### PRTG
+
+https://www.paessler.com/prtg
 
 A network monitoring software that is powerful and easy to use. Free for 100 sensors.
 
-Zabbix
+### Zabbix
+
+http://www.zabbix.com/
 
 The ultimate enterprise-level software designed for real-time monitoring of millions of metrics collected from tens of thousands of servers, virtual machines and network devices.
 
-Observium
+### Observium
+
+http://www.observium.org/
 
 A low-maintenance auto-discovering network monitoring platform supporting a wide range of device types, platforms and operating systems.
 
-LibreNMS
+### LibreNMS
+
+http://www.librenms.org/
 
 A fully featured network monitoring system that provides a wealth of features and device support.
 
-Cacti
+### Cacti
+
+http://www.cacti.net/
 
 A complete network graphing solution designed to harness the power of RRDTool's data storage and graphing functionality.
 
-Munin
+### Munin
+
+http://munin-monitoring.org/
 
 Surveys all your computers and remembers what it saw. It presents all the information in graphs through a web interface.
 
-ZenOSS
+### ZenOSS
+
+https://www.zenoss.com/
 
 An award winning, open source monitoring product that automatically discovers resources, without the use of agents, and provides visibility across all aspects of your IT environment whether physical, virtual.
 
-AlienVault OSSIM
+### AlienVault OSSIM
+
+https://www.alienvault.com/products/ossim
 
 An open source security information and event management system. OSSIM combines Snort, OpenVAS, Nagios, OSSEC, and other tools into a single portal with log collection and correlation.
 
-Graylog
+### Graylog
+
+https://www.graylog.org/
 
 Centralize and aggregate all your log files for 100% visibility. Use our powerful query language to search through terabytes of log data to discover and analyze important information.
 
-Sensu
+### Sensu
+
+https://sensuapp.org/
 
 Monitoring that doesn't suck. Monitor servers, services, application health, and business KPIs. Collect and analyze custom metrics. Get notified about failures before your users do.
 
-Spiceworks Network Monitor
+### Spiceworks Network Monitor
+
+http://www.spiceworks.com/free-network-monitoring-management-software/
 
 Spiceworks is a free network monitoring software that runs on Windows. It's very easy to set up and use, although it's a bit limited.
 
-Cabot
+### Cabot
+
+http://cabotapp.com/
 
 Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty.
 
-Desktop Central
+### Desktop Central
+
+https://www.manageengine.com/products/desktop-central/
 
 Self-hosted, inventory and patch management for Windows and Linux. Really nice to automate updates of OS and 3rd party. Supports up to 25 devices for free. Also includes MDM for mobile devices.
 
-Configuration Management
+## Configuration Management
 
-The Foreman
+### The Foreman
 
 Foreman (also known as The Foreman) is an open source complete life cycle systems management tool for provisioning, configuring and monitoring of physical and virtual servers.
 
-The Foreman tutorial
-r10k
+* [The Foreman tutorial](https://www.reddit.com/r/homelab/wiki/software/theforeman)
+
+### r10k
+
+https://github.com/puppetlabs/r10k
 
 R10k provides a general purpose toolset for deploying Puppet environments and modules. It implements the Puppetfile format and provides a native implementation of Puppet dynamic environments.
 
-r10k tutorial
-Media
+* [r10k tutorial](https://www.reddit.com/r/homelab/wiki/software/r10k)
 
-Plex
+## Media
+
+### Plex
+
+https://plex.tv/
 
 Plex is a media server software package that organizes all of your media and can allow you access to it anywhere in the world on nearly every device available. It supports multiple file formats with movies, music, and photos while transcoding any media to devices that can’t support it.
 
-Emby
+### Emby
+
+https://emby.media/
 
 Media server for personal streaming movies tv music photos in mobile app or browser for all devices including android, iOS, windows phone, appletv, androidtv, smarttv, and dlna.
 
-Kodi
+### Kodi
+
+https://kodi.tv/
 
 Kodi® Kodi® (formerly known as XBMC™) is an award-winning free and open source (GPL) software media center for playing videos, music, pictures, games, and more. Kodi runs on Linux, OS X, Windows, iOS, and Android, featuring a 10-foot user interface for use with televisions and remote controls.
 
-Remote Access
+## Remote Access
 
-Guacamole
+### Guacamole
+
+https://guacamole.incubator.apache.org/
 
 A clientless remote desktop gateway. It supports standard protocols like VNC and RDP.
 
-Chrome Remote Desktop
+### Chrome Remote Desktop
+
+https://chrome.google.com/webstore/detail/chrome-remote-desktop/gbchcmhmhahfdphkhkmpfmihenigjmpp?hl=en
 
 Allows users to remotely access another computer through Chrome browser or a Chromebook.
 
-mRemoteNG
+### mRemoteNG
+
+http://www.mremoteng.org/
 
 A fork of mRemote, an open source, tabbed, multi-protocol, remote connections manager. mRemoteNG adds bug fixes and new features to mRemote.
 
-NoMachine
+### NoMachine
+
+https://www.nomachine.com/
 
 Get to your desktop at the speed of light. NoMachine is the fastest remote desktop you have ever tried. Control any computer in the world and start working on it
 
-Terminals
+### Terminals
+
+http://terminals.codeplex.com/
 
 Terminals is a secure, multi tab terminal services/remote desktop client for Windows that supports RDP/VNC/VMRC/SSH/Telnet/RAS/ICA Citrix, and HTTP/HTTPS viewers
 
-Remote Desktop Gateway
+### Remote Desktop Gateway
 
 Remote Desktop Gateway (or RDG) is a Windows Server specific role which proxies Remote Desktop (RDP) connections from your favorite RDP client over an externally accessible HTTPS connection, allowing you to more easily bypass strict firewalls, as well as integrate it with your existing web infrastructure, such as behind a web application firewall, load balancer, or reverse proxy.
 
-Remote Configuration / Management
+## Remote Configuration / Management
 
-Webmin
+### Webmin
+
+http://www.webmin.com/
 
 Webmin is a web-based interface for system administration for Unix. Using any modern web browser, you can setup user accounts, Apache, DNS, file sharing and much more.
 
-Ajenti
+### Ajenti
+
+http://ajenti.org/
 
 Ajenti is a Linux & BSD web admin panel.
 
-InterWorx
+### InterWorx
+
+http://interworx.com/
 
 InterWorx is a Linux-based web hosting control panel that provides a graphical interface and automation tools designed to simplify the process of hosting a website. Note: Resellers can provide a single-domain free license.
 
-cPanel
+### cPanel
+
+http://www.cpanel.com/
 
 cPanel is a Linux-based web hosting control panel that provides a graphical interface and automation tools designed to simplify the process of hosting a web site.
 
-Cockpit
+### Cockpit
+
+http://cockpit-project.org/
 
 Cockpit is an interactive server admin interface for GNU/Linux. It is easy to use and very light weight.
 
-VoIP
+## VoIP
 
-Elastix
+### Elastix
+
+http://www.elastix.org/en/
 
 An Open Source Software to establish Unified Communications. About this concept, Elastix goal is to incorporate all the communication alternatives, available at an enterprise level, into a unique solution.
 
-Asterisk
+### Asterisk
+
+http://www.asterisk.org/
 
 An open source framework for building communications applications. Asterisk turns an ordinary computer into a communications server.
 
-FreePBX
+### FreePBX
+
+https://www.freepbx.org/
 
 A web-based open source GUI (graphical user interface) that controls and manages Asterisk (PBX).
 
-Backup
+## Backup
 
-xapi-back
+### xapi-back
+
+https://github.com/izderadicka/xapi-back
 
 A simple backup tool for XenServer or XCP – xen hypervisors using xapi toolstack. xapi-back is a command line tool with simple and clear interface (command + options). The tool is written in python.
 
-Veeam Endpoint Backup Free
+### Veeam Endpoint Backup Free
+
+https://www.veeam.com/endpoint-backup-free.html
 
 Provides a simple solution for backing up Windows-based desktops and laptops.
 
-FOG
+### FOG
+
+https://fogproject.org/
 
 A free, open source computer cloning solution.
 
